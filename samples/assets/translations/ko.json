@@ -1,0 +1,25 @@
+{
+  "common": {
+    "required": "필수 입력 항목입니다",
+    "save": "저장"
+  },
+  "add_trip": {
+    "title": "여행 추가",
+    "section_plan": "출사 계획",
+    "section_plan_desc": "날짜, 위치, 장비 메모를 선택하세요",
+    "trip_name": "여행 이름",
+    "date_range": "기간",
+    "pick_range": "기간을 선택하세요",
+    "saved_locally": "로컬 저장 완료(동기화 큐에 등록)"
+  },
+  "add_trail": {
+    "title": "트레일 추가",
+    "trail_name": "트레일 이름",
+    "distance_km": "거리(km)",
+    "gpx_kml": "GPX/KML 가져오기",
+    "gpx_kml_desc": "루트 파일을 첨부하면 지도에서 미리볼 수 있어요",
+    "mock_upload": "모의 업로드 완료(스텁)",
+    "saved_locally": "로컬 저장 완료(동기화 큐에 등록)",
+    "goto": "트레일 추가로 이동"
+  }
+}

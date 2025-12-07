@@ -1,0 +1,25 @@
+{
+  "common": {
+    "required": "This field is required",
+    "save": "Save"
+  },
+  "add_trip": {
+    "title": "Add Trip",
+    "section_plan": "Plan your shoot",
+    "section_plan_desc": "Pick dates, locations, and gear notes",
+    "trip_name": "Trip name",
+    "date_range": "Date range",
+    "pick_range": "Pick a date range",
+    "saved_locally": "Saved locally (queued for sync)"
+  },
+  "add_trail": {
+    "title": "Add Trail",
+    "trail_name": "Trail name",
+    "distance_km": "Distance (km)",
+    "gpx_kml": "Import GPX/KML",
+    "gpx_kml_desc": "Attach your route file to preview on the map",
+    "mock_upload": "Pretend upload complete (stub)",
+    "saved_locally": "Saved locally (queued for sync)",
+    "goto": "Go to Add Trail"
+  }
+}
